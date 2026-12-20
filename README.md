@@ -280,20 +280,6 @@ Continuously developing practical skills in:
 
 ---
 
-## 📊 GitHub Overview
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=GOKUL-S2648&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GOKUL-S2648&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages"/>
-
-<img src="https://streak-stats.demolab.com?user=GOKUL-S2648&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak"/>
-
-</div>
-
----
-
 ## 🌐 Let's Connect
 
 <div align="center">
@@ -316,18 +302,3 @@ I'm always happy to connect with developers, exchange ideas, and explore opportu
 
 ---
 
-## 💭 My Philosophy
-
-> **Build with curiosity. Learn with purpose. Improve through experimentation.**
-
-I believe consistent learning, practical problem-solving, and hands-on development are key to becoming a better engineer.
-
-<div align="center">
-
-### 🚀 BUILD · LEARN · INNOVATE · DEPLOY
-
-**Thanks for visiting my profile! 👋**
-
-⭐ Explore my repositories and follow my development journey.
-
-</div>
