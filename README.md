@@ -115,235 +115,97 @@ My interests include **AI/ML, Generative AI, Retrieval-Augmented Generation (RAG
 
 ---
 
-# 🚀 Featured Projects
+## ⭐ Featured Projects
 
-<div align="center">
+### 🧠 DocuMind AI
+**Universal Multimodal Document Intelligence & Grounded RAG Platform**
 
-*Building practical solutions across AI, automation, full-stack development, and cloud computing.*
+A document intelligence platform designed to analyze documents, generate summaries, and provide grounded question answering with page-level references.
 
-</div>
+**Tech:** `Python` `FastAPI` `React` `ChromaDB` `Google Gemini`
 
-<table>
-<tr>
-<td width="50%" valign="top">
+🔗 [View Project](ADD_DOCUMIND_PROJECT_URL)
+
+---
 
 ### 🏠 Smart Hostel Room Allocation Portal
 
-**Full-Stack Hostel Management Platform**
+A full-stack hostel management platform designed to simplify room allocation through student and administrator workflows, room management, and booking-related operations.
 
-A web-based hostel portal designed to organize student and administrator workflows, room management, and booking-related operations.
+**Tech:** `React` `Vite` `Node.js` `Express.js` `MongoDB` `JWT`
 
-**Focus Areas**
-- 🛏️ Room management and allocation workflows
-- 👨‍🎓 Student-facing operations
-- 🔐 Authentication support
-- 📋 Booking management
+🔗 [View Project](https://github.com/GOKUL-S2648/hostelroom)
 
-**Technologies**
+---
 
-`React` `Vite` `Node.js` `Express.js` `MongoDB` `JWT`
+### 🧠 NeuroScan AI
+**Deep Learning-Based Early Brain Tumor Detection and Classification**
 
-<br/>
+A brain MRI image classification project designed to identify Glioma, Meningioma, Pituitary Tumor, and No Tumor categories using deep learning.
 
-<a href="https://github.com/GOKUL-S2648/hostelroom">
-  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" alt="View Smart Hostel Portal Repository"/>
-</a>
+**Tech:** `Python` `PyTorch` `CNN` `React` `TypeScript`
 
-</td>
-<td width="50%" valign="top">
+🔗 [View Project](https://github.com/GOKUL-S2648/Deep-Learning-Based-Early-Brain-Tumor-Detection-and-Classification-using-MRI-Images)
 
-### 🧠 Brain Tumor AI
-
-**Deep Learning-Based MRI Classification**
-
-A medical image analysis project focused on brain tumor detection and classification using MRI images and deep learning techniques.
-
-**Focus Areas**
-- 🖼️ MRI image preprocessing
-- 🧠 Image classification
-- 🤖 Deep learning
-- 📊 Model prediction
-
-**Technologies**
-
-`Python` `PyTorch` `CNN` `OpenCV`
-
-<br/>
-
-<a href="https://github.com/GOKUL-S2648/Deep-Learning-Based-Early-Brain-Tumor-Detection-and-Classification-using-MRI-Images">
-  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" alt="View Brain Tumor AI Repository"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 📚 RAG — Retrieval-Augmented Generation
-
-**Context-Aware AI & Knowledge Retrieval**
-
-An AI project exploring Retrieval-Augmented Generation, combining information retrieval with large language models to generate responses informed by relevant external information.
-
-**Focus Areas**
-- 📄 Knowledge retrieval
-- 🧠 Context-aware responses
-- 🔎 Information search
-- 🤖 LLM-powered applications
-
-**Technologies**
-
-`RAG` `LLMs` `Information Retrieval`
-
-<br/>
-
-<a href="https://github.com/GOKUL-S2648/rag">
-  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" alt="View RAG Repository"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
+---
 
 ### 🏡 AI House Price Predicting Analyzer
 
-**AI-Based Housing Analysis Platform**
+An AI-based platform for analyzing affordable housing options and providing house price prediction and affordability insights.
 
-A project focused on analyzing housing affordability and providing house price prediction and related insights.
+**Tech:** `React` `TypeScript` `Python` `Machine Learning` `Google Gemini`
 
-**Focus Areas**
-- 🏠 Housing affordability
-- 📈 Price prediction
-- 🤖 AI-assisted insights
-- 📊 Housing analysis
+🔗 [View Project](https://github.com/GOKUL-S2648/AI-House-Price-Predicting-Analyzer)
 
-**Technologies**
-
-`React` `TypeScript` `Python` `Machine Learning` `Generative AI`
-
-<br/>
-
-<a href="https://github.com/GOKUL-S2648/AI-House-Price-Predicting-Analyzer">
-  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" alt="View House Price Analyzer Repository"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
+---
 
 ### 🔐 Secure Cloud Vault
 
-**Cloud-Based File Management**
-
 A cloud-oriented application focused on file storage and sharing, with an emphasis on secure access and cloud service integration.
 
-**Focus Areas**
-- ☁️ Cloud storage
-- 🔒 Secure file management
-- 🔑 Access control
-- 🔗 Service integration
+**Tech:** `React` `Flask` `AWS S3` `MySQL` `Supabase` `Groq API`
 
-**Technologies**
+🔗 [View Project](https://github.com/GOKUL-S2648/Secure_Cloud-vault)
 
-`React` `Flask` `AWS S3` `MySQL` `Supabase` `Groq API`
+---
 
-<br/>
+### 💰 SmartSpend – Personal Finance Management Platform
 
-<a href="https://github.com/GOKUL-S2648/Secure_Cloud-vault">
-  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" alt="View Secure Cloud Vault Repository"/>
-</a>
+A personal finance project designed to help users organize expenses and understand their spending through a centralized application.
 
-</td>
-<td width="50%" valign="top">
+**Tech:** `JavaScript` `Web Development`
 
-### 💰 Smart Spend
+🔗 [View Project](https://github.com/GOKUL-S2648/Smart-spend)
 
-**Personal Finance Management**
-
-A project focused on helping users organize expenses and improve awareness of personal spending.
-
-**Focus Areas**
-- 💳 Expense organization
-- 📊 Spending insights
-- 💰 Personal finance
-- 🌐 Web application development
-
-**Technologies**
-
-`JavaScript` `Web Development`
-
-<br/>
-
-<a href="https://github.com/GOKUL-S2648/Smart-spend">
-  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" alt="View Smart Spend Repository"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
+---
 
 ### 🎓 Student Learning Gap Detection
 
-**AI-Based Educational Support**
-
 An educational technology project focused on identifying potential learning gaps and supporting targeted learning interventions.
 
-**Focus Areas**
-- 📚 Learning analytics
-- 🎯 Learning gap identification
-- 📊 Student learning insights
-- 💻 Educational applications
+**Tech:** `AI/ML` `JavaScript` `Web Development`
 
-**Technologies**
+🔗 [View Project](https://github.com/GOKUL-S2648/AI-Based-Student-Learning-Gap-Detection-System)
 
-`JavaScript` `Web Development`
+---
 
-<br/>
+### 🔒 Secure Communication System
 
-<a href="https://github.com/GOKUL-S2648/AI-Based-Student-Learning-Gap-Detection-System">
-  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" alt="View Student Learning Project"/>
-</a>
+A secure real-time communication application focused on protecting messages using modern cryptographic techniques.
 
-</td>
-<td width="50%" valign="top">
+**Tech:** `C#` `.NET 8` `ASP.NET Core` `SignalR` `ECC` `AES-GCM`
 
-### 🧠 NeuroScan AI
+🔗 [View Project](ADD_SECURE_COMMUNICATION_PROJECT_URL)
 
-**Brain Tumor Detection and Classification Platform**
+---
 
-A project combining deep learning-based MRI classification with a web interface for presenting analysis results.
+### 🪪 ID Card & Business Card Extractor
 
-**Focus Areas**
-- 🖼️ MRI image analysis
-- 🧠 Tumor classification
-- 📊 Diagnostic result presentation
-- 🌐 Web application integration
+An AI-powered information extraction application that processes card images and converts visual information into structured contact details.
 
-**Technologies**
+**Tech:** `Python` `PaddleOCR` `Google Gemini`
 
-`Python` `PyTorch` `React` `TypeScript`
-
-<br/>
-
-<a href="https://github.com/GOKUL-S2648/Deep-Learning-Based-Early-Brain-Tumor-Detection-and-Classification-using-MRI-Images">
-  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" alt="View NeuroScan AI Repository"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<a href="https://github.com/GOKUL-S2648?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore_All_Projects-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Projects"/>
-</a>
-
-</div>
+🔗 [View Project](ADD_CARD_EXTRACTOR_PROJECT_URL)
 
 ---
 
